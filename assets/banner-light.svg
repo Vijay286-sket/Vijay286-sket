@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <!-- Palette: bg #F4F6F3; ink #14201F; accent #2F7F79; secondary #5FA8A0; muted #9AA7A3; border #DDE5E1 -->
+  <title id="title">Vijay Sai — AI Engineer</title>
+  <desc id="desc">Vijay Sai — AI Engineer | LLM Systems | RAG | Agents</desc>
+  <rect width="1200" height="300" fill="#F4F6F3"/>
+  <path d="M0 255 H1200" stroke="#DDE5E1" stroke-width="1"/>
+  <circle cx="1090" cy="110" r="94" fill="#5FA8A0" opacity="0.08"/>
+  <circle cx="1090" cy="110" r="68" fill="none" stroke="#DDE5E1" stroke-width="1"/>
+  <path d="M1088 56 C1092 78 1094 91 1107 106 C1094 110 1088 125 1085 148 C1079 127 1071 113 1052 108 C1072 101 1082 85 1088 56Z" fill="#2F7F79"/>
+  <path d="M1048 160 L1070 145 M1114 75 L1132 60 M1133 159 L1115 145" stroke="#5FA8A0" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <circle cx="1048" cy="160" r="3" fill="#5FA8A0"/>
+  <circle cx="1132" cy="60" r="3" fill="#5FA8A0"/>
+  <circle cx="1133" cy="159" r="3" fill="#5FA8A0"/>
+  <text x="88" y="132" fill="#14201F" font-family="Georgia, 'Times New Roman', serif" font-size="76" letter-spacing="-1.8">Vijay Sai</text>
+  <text x="92" y="181" fill="#2F7F79" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" letter-spacing="1.2">AI Engineer | LLM Systems | RAG | Agents</text>
+  <text x="92" y="222" fill="#9AA7A3" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="2.5">BUILDING RELIABLE AI SYSTEMS</text>
+  <path d="M92 239 H270" stroke="#2F7F79" stroke-width="2"/>
+</svg>
