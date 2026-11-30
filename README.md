@@ -36,6 +36,38 @@ I have worked on AI products in the food-tech and business operations space, inc
 
 ---
 
+## 💼 Professional Experience
+
+<details open>
+<summary><b>AI Developer — SolutionBuggy Pvt. Ltd. | Oct 2025 – Oct 2026</b></summary>
+
+Worked on **FoodConsulting.ai**, an AI-powered food product development and market intelligence platform. My focus was moving product workflows beyond one-shot LLM prompts into modular, research-backed systems with dedicated logic, retrieval and validation.
+
+- Reworked Concept Studio ingredient, nutrition and formulation workflows; reduced end-to-end response time from **5 minutes to 3 minutes**, with ingredient recommendations in about **30 seconds**.
+- Built a **six-agent process-flow architecture** with session memory (“second brain”), reducing generation time from about **7 minutes to around 1 minute or less**.
+- Rebuilt Idea-to-Report as a role-specialised multi-agent RAG pipeline with empirical retrieval and data cleaning; reported report accuracy/credibility improved from about **30% to 90%**.
+- Developed FSSAI label extraction and compliance workflows across nutrition, ingredients and allergens, with regulation-grounded checks and clause-level reports.
+- Worked with around **10 million data points** for trend and sentiment analysis and scraped around **10,000 competitor products** from Blinkit, Zepto and Amazon.
+- Built backend services using **FastAPI, PostgreSQL and pgvector**, collaborating with food technologists, product teams and leadership.
+
+</details>
+
+<details>
+<summary><b>Data Analyst Intern — UpGrad | Jan 2025 – May 2025</b></summary>
+
+- Built predictive models for advertising optimization using Python, SQL and machine learning.
+- Performed feature engineering and exploratory data analysis to evaluate models and support business insights.
+- Developed Streamlit dashboards and automated analytics workflows; used MLflow for experiment tracking.
+
+</details>
+
+## 🎓 Education
+
+**B.Tech — Computer Science and Engineering (Data Science & Machine Learning)**  
+Lovely Professional University · 2021–2025 · CGPA: 8.01/10
+
+---
+
 ## 🧭 Explore My Work
 
 <details open>
