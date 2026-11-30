@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8">
+  <!-- Dark palette: accent #4FB3A9; border #24332F -->
+  <path d="M0 4 H1200" stroke="#24332F" stroke-width="1"/>
+  <path d="M0 4 H1200" stroke="#4FB3A9" stroke-width="1.5" opacity="0.8"/>
+</svg>
